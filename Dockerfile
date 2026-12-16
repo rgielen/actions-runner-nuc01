@@ -11,7 +11,7 @@
 # release, and ARC registers runners with self-update off, so this line has to move
 # within that window. Renovate moves it (renovate.json) and automerges the bump once the
 # build is green.
-FROM ghcr.io/actions/actions-runner:2.339.0@sha256:10b27a808cadac719f97ba54e0aad3f97de2809fae33a9d7c0e7173147952359 AS base
+FROM ghcr.io/actions/actions-runner:2.339.1@sha256:c42d2486c3e48af611257202bf1616cceaa916d5b56d5a1c84a5a138d206e84f AS base
 
 # Upstream's image carries the runner, git, curl, jq, unzip and the Docker CLI with
 # buildx, and nothing that compiles. The jobs this image is for need five things more:
